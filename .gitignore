@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+assets/.DS_Store
+.env
+*.log
+match_history.json
+music_library.json
